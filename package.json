@@ -1,0 +1,69 @@
+{
+  "name": "ubuntu-wallet",
+  "version": "1.0.0",
+  "description": "Ubuntu Wallet - A Digital Identity Wallet for South Africa",
+  "main": "index.js",
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "start": "react-native start",
+    "test": "jest",
+    "web": "webpack serve --mode=development"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "^1.23.1",
+    "@react-navigation/bottom-tabs": "^6.5.20",
+    "@react-navigation/native": "^6.1.17",
+    "@react-navigation/stack": "^6.3.29",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-native": "0.74.1",
+    "react-native-biometrics": "^3.0.1",
+    "react-native-gesture-handler": "^2.16.2",
+    "react-native-keychain": "^8.2.0",
+    "react-native-qrcode-svg": "^6.3.1",
+    "react-native-safe-area-context": "^4.10.1",
+    "react-native-screens": "^3.31.1",
+    "react-native-svg": "^15.3.0",
+    "react-native-svg-transformer": "^1.5.3",
+    "react-native-vector-icons": "^10.1.0",
+    "react-native-voice": "^0.3.0",
+    "react-native-web": "^0.19.11"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "@babel/preset-env": "^7.20.0",
+    "@babel/runtime": "^7.20.0",
+    "@react-native-community/cli": "latest",
+    "@react-native/babel-preset": "0.74.83",
+    "@react-native/eslint-config": "0.74.83",
+    "@react-native/metro-config": "0.74.83",
+    "@react-native/typescript-config": "0.74.83",
+    "@svgr/webpack": "^8.1.0",
+    "@types/react-native-vector-icons": "^6.4.18",
+    "babel-jest": "^29.6.3",
+    "babel-loader": "^9.1.3",
+    "babel-plugin-react-native-web": "^0.19.11",
+    "eslint": "^8.19.0",
+    "html-webpack-plugin": "^5.6.0",
+    "jest": "^29.6.3",
+    "prettier": "2.8.8",
+    "react-test-renderer": "18.2.0",
+    "typescript": "5.0.4",
+    "url-loader": "^4.1.1",
+    "webpack": "^5.91.0",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^5.0.4"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "react-native",
+    "digital-identity",
+    "offline-first",
+    "south-africa"
+  ],
+  "author": "",
+  "license": "ISC"
+}
